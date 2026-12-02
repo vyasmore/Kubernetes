@@ -26,7 +26,7 @@
 <p><img src="https://kubernetes.io/images/docs/Container_Evolution.svg" alt="Deployment evolution"></p>
 <h3 id="containers-deployment--">Containers deployment :-</h3>
 <p>Containers are similar to VMs, but they have relaxed isolation properties to share the Operating System (OS) among the applications. Therefore, containers are considered lightweight. Similar to a VM, a container has its own filesystem, share of CPU, memory, process space, and more. As they are decoupled from the underlying infrastructure, they are portable across clouds and OS distributions.</p>
-<p>Containers have become popular because they provide extra benefits, such as:</p>
+<h4 id="containers-have-become-popular-because-they-provide-extra-benefits-such-as--">Containers have become popular because they provide extra benefits, such as :-</h4>
 <ul>
 <li>Agile application creation and deployment: increased ease and efficiency of container image creation compared to VM image use.</li>
 <li>Continuous development, integration, and deployment: provides reliable and frequent container image build and deployment with quick and efficient rollbacks (due to image immutability).</li>
