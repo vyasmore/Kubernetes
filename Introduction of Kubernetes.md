@@ -22,7 +22,7 @@
 <li><strong>IPv4/IPv6 dual-stack</strong> Allocation of IPv4 and IPv6 addresses to Pods and Services.</li>
 <li><strong>Designed for extensibility</strong> Add features to your Kubernetes cluster without changing upstream source code.</li>
 </ul>
-<h3 id="diagram-of-kubernetes--">Diagram of kubernetes :-</h3>
+<h3 id="diagram-of-kubernetes--">Diagram of Kubernetes :-</h3>
 <p><img src="https://kubernetes.io/images/docs/Container_Evolution.svg" alt="Deployment evolution"></p>
 <h3 id="containers-deployment--">Containers deployment :-</h3>
 <p>Containers are similar to VMs, but they have relaxed isolation properties to share the Operating System (OS) among the applications. Therefore, containers are considered lightweight. Similar to a VM, a container has its own filesystem, share of CPU, memory, process space, and more. As they are decoupled from the underlying infrastructure, they are portable across clouds and OS distributions.</p>
