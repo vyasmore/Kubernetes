@@ -6,7 +6,7 @@
 <h1 id="kubernetes">Kubernetes</h1>
 <p>Kubernetes is a <strong>portable, extensible, open source platform for managing containerized workloads and services that facilitate both declarative configuration and automation</strong>. It has a large, rapidly growing ecosystem. Kubernetes services, support, and tools are widely available.</p>
 <p>An <strong>open-source container orchestration system that automates deploying, scaling, and managing containerized applications across clusters of machines</strong>. Originally created by Google and now maintained by the Cloud Native Computing Foundation (CNCF), it lets you define your desired application state in configuration files (typically YAML) and continuously reconciles the cluster to match the file.</p>
-<h2 id="need-of-kubernetes--">Need of kubernetes :-</h2>
+<h2 id="need-of-kubernetes--">Need of Kubernetes :-</h2>
 <p>Containers are a good way to bundle and run your applications. In a production environment, you need to manage the containers that run the applications and ensure that there is no downtime. For example, if a container goes down, another container needs to start. Wouldn’t it be easier if this behavior was handled by a system?</p>
 <p>That’s how Kubernetes comes to the rescue! Kubernetes provides you with a framework to run distributed systems resiliently. It takes care of scaling and failover for your application, provides deployment patterns, and more. For example: Kubernetes can easily manage a canary deployment for your system.</p>
 <h3 id="kubernetes-provides--">Kubernetes provides :-</h3>
